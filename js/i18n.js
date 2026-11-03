@@ -84,6 +84,11 @@ const I18N = {
       "Organiser et gérer sessions, joueurs et matchs de badminton — pensée pour fluidifier la coordination de club et d'événements.",
     "repo.hubmovies":
       "Une application mobile-first pour gérer films et séries.",
+    "repo.contelune":
+      "Histoires du soir interactives pour enfants : on choisit un thème et des héros, une IA locale raconte à voix haute une histoire illustrée, chapitre par chapitre.",
+    "repo.crema":
+      "Suivi de budget et de patrimoine qui explique simplement : budget du mois, import des relevés bancaires, comptes, crédits et bilan mensuel.",
+    "work.local": "Projet perso · local",
 
     "oss.kibana_health":
       "Plugin Kibana 4.x à 7.x qui colore une métrique selon l'état de santé prévu.",
@@ -209,6 +214,11 @@ const I18N = {
       "Organize and manage badminton sessions, players and matches — built to streamline club and event coordination.",
     "repo.hubmovies":
       "A mobile-first application for managing films and series.",
+    "repo.contelune":
+      "Interactive bedtime stories for kids: pick a theme and heroes, and a local AI reads aloud an illustrated story, chapter by chapter.",
+    "repo.crema":
+      "Budget and net-worth tracker that explains things simply: monthly budget, bank statement import, accounts, loans and monthly review.",
+    "work.local": "Personal project · local",
 
     "oss.kibana_health":
       "Kibana 4.x to 7.x plugin that colors a metric according to its expected health state.",

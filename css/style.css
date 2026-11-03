@@ -888,6 +888,14 @@ h2 em {
   font-size: 16px;
 }
 
+.project__note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 /* Liste open source */
 .oss__head {
   display: flex;
