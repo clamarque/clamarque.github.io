@@ -817,9 +817,14 @@ h2 em {
   .flow .beat__view {
     padding-top: calc(var(--art, 45vh) - 73px);
   }
-  /* Le texte passe devant les particules en défilant */
+  /* Le texte passe devant les particules en défilant : son fond les recouvre */
   .flow #scene {
     opacity: 0.45;
+  }
+  .flow .hero__view > :not(.hero__art),
+  .flow .beat__text {
+    background: var(--bg);
+    box-shadow: 0 0 12px 12px var(--bg);
   }
 }
 
