@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clamarque.github.io/sitemap.xml

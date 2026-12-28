@@ -182,10 +182,9 @@ function readSavedLang() {
 }
 
 function detectInitialLang() {
+  // Pas de détection par le navigateur : un robot en anglais indexerait la page en anglais sous un titre français
   const saved = readSavedLang()
-  if (saved && SUPPORTED.includes(saved)) return saved
-  const browser = (navigator.language || "fr").slice(0, 2).toLowerCase()
-  return browser === "en" ? "en" : "fr"
+  return SUPPORTED.includes(saved) ? saved : "fr"
 }
 
 let currentLang = "fr"
@@ -212,7 +211,7 @@ function applyLang(lang) {
     })
     toggle.setAttribute(
       "aria-label",
-      lang === "fr" ? "Switch to English" : "Passer en français"
+      lang === "fr" ? "FR / EN, switch to English" : "FR / EN, passer en français"
     )
   }
 
