@@ -405,11 +405,13 @@ h2 em {
 
 .brew b {
   font-weight: 600;
+  color: var(--caramel);
 }
 
 .brew p {
   display: grid;
   max-width: 48ch;
+  font-size: 0.94em;
 }
 
 .js .brew {
@@ -422,6 +424,7 @@ h2 em {
 
 .js .brew li:not(.is-on) b {
   font-weight: 400;
+  color: inherit;
 }
 
 .js .brew p {
