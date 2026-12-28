@@ -10,257 +10,163 @@ const I18N = {
     "nav.work": "Projets",
     "nav.experience": "Parcours",
     "nav.cta": "Me contacter",
-
-    "hero.available": "Disponible en freelance",
+    "hero.available": "Ouvert aux missions ponctuelles",
     "hero.meta": "10+ ans en ESN · Lille",
-    "hero.title": "Je conçois des produits web <em>rapides, fiables</em> et beaux.",
-    "hero.body":
-      "Je suis Charles, développeur full-stack JavaScript. <strong>Plus de dix ans</strong> à livrer pour le retail &amp; l'e-commerce, l'immobilier, l'énergie et le transport — de l'idée à la production, sans superflu.",
+    "hero.title": "L'IA se prépare <em>sur place</em>, comme un bon café.",
+    "hero.body": "Je suis Charles, <em>forward deployed engineer</em> (FDE) : je travaille dans vos équipes, avec vos outils, jusqu'à la mise en service.",
+    "hero.case": "Sur une mission en cours, du ticket à la merge request",
+    "brew.1.t": "Prendre la commande",
+    "brew.1.d": "Le ticket arrive. J'en garde les faits bruts, sans interprétation.",
+    "brew.2.t": "Choisir le grain",
+    "brew.2.d": "Un agent remonte la cause ou cadre le besoin, code et données en main.",
+    "brew.3.t": "Goûter à l'aveugle",
+    "brew.3.d": "Un second agent cherche une autre piste, sans voir la première.",
+    "brew.4.t": "Doser",
+    "brew.4.d": "Un plan aux critères vérifiables. Rien ne s'exécute sans mon accord.",
+    "brew.5.t": "Extraire",
+    "brew.5.d": "Le test échoue d'abord, le code le fait passer ensuite.",
+    "brew.6.t": "Servir",
+    "brew.6.d": "Relecture en local, puis la merge request part à l'équipe.",
     "hero.cta.work": "Voir mes projets",
     "hero.cta.talk": "Discutons-en →",
-
-    "stats.years": "Années d'expérience",
-    "stats.projects": "Projets livrés",
-    "stats.stars": "Étoiles GitHub",
-    "stats.coffees": "Cappuccinos par jour",
-
-    "positioning.eyebrow": "I. Positionnement",
-    "positioning.title": "Builder, <em>pas juste</em> développeur.",
-    "positioning.body":
-      "Dix ans de conseil m'ont appris que livrer du code ne suffit pas. Je pense produit, je me soucie du résultat business et de la maintenabilité long terme — comme un membre d'équipe fiable. Le résultat : des apps livrées plus vite, qui scalent proprement et qui font plaisir à utiliser.",
-    "about.daily": "Au quotidien",
-
-    "gh.langs": "Langages GitHub",
-    "gh.repos": "dépôts",
-    "gh.stars": "étoiles",
-    "gh.followers": "abonnés",
-
-    "now.building.title": "Je construis",
-    "now.building.body":
-      "Badminton Manager, une web app pour organiser sessions, joueurs et matchs — en Next.js et TypeScript.",
-    "now.learning.title": "J'apprends",
-    "now.learning.body":
-      "React Server Components, runtimes edge et workflows de dev assistés par IA.",
-    "now.exploring.title": "J'explore",
-    "now.exploring.body":
-      "Design systems, motion design et patterns d'UI accessibles.",
-
-    "services.eyebrow": "II. Services",
-    "services.title": "Comment je peux <em>aider</em>",
-    "services.lead":
-      "Trois façons de travailler ensemble. Chaque mission démarre par un appel découverte gratuit pour cadrer le bon format.",
-    "services.popular": "Le plus demandé",
-    "services.quote": "Sur devis",
-    "services.cta": "Discutons-en →",
-
-    "services.mvp.title": "MVP & build produit",
-    "services.mvp.desc":
-      "D'une idée à une v1 livrable et soignée. Stack moderne, architecture propre, vrais utilisateurs en semaines — pas en mois.",
-    "services.mvp.b1": "Architecture & choix techniques",
-    "services.mvp.b2": "Frontend, API & base de données",
-    "services.mvp.b3": "Hébergement & CI/CD",
-
-    "services.dev.title": "Développement continu",
-    "services.dev.desc":
-      "Intégré comme dev full-stack senior dans votre équipe. Livrer des features, hausser la qualité, mentorer les juniors si besoin.",
-    "services.dev.b1": "Livraison de features & code reviews",
-    "services.dev.b2": "Couverture front & back",
-    "services.dev.b3": "Async-friendly, full remote",
-
-    "services.audit.title": "Audit & refactor",
-    "services.audit.desc":
-      "Revue de code, audit performance & UX d'une app existante, avec un plan d'actions priorisé. Implémentation en option.",
-    "services.audit.b1": "Revue architecture & code",
-    "services.audit.b2": "Performance & SEO",
-    "services.audit.b3": "Rapport écrit & roadmap",
-
-    "work.eyebrow": "III. Projets",
-    "work.title": "Ce que j'ai <em>construit</em>",
-    "work.lead":
-      "Une sélection de projets favoris, de l'interface utilisateur à l'architecture backend.",
+    "services.title": "Trois façons de <em>commander</em>",
     "work.cta": "Tous les projets ↗",
-
-    "repo.badminton":
-      "Organiser et gérer sessions, joueurs et matchs de badminton — pensée pour fluidifier la coordination de club et d'événements.",
-    "repo.hubmovies":
-      "Une application mobile-first pour gérer films et séries.",
-    "repo.contelune":
-      "Histoires du soir interactives pour enfants : on choisit un thème et des héros, une IA locale raconte à voix haute une histoire illustrée, chapitre par chapitre.",
-    "repo.crema":
-      "Suivi de budget et de patrimoine qui explique simplement : budget du mois, import des relevés bancaires, comptes, crédits et bilan mensuel.",
-    "work.local": "Projet perso · local",
-
-    "oss.kibana_health":
-      "Plugin Kibana 4.x à 7.x qui colore une métrique selon l'état de santé prévu.",
-    "oss.angular_dashboard": "Plateforme de gestion de collaborateurs.",
-    "oss.kibana_installer":
-      "Script Node pour installer automatiquement des plugins Kibana 5.",
-    "oss.workflow":
-      "Gulpfile rapide pour optimiser les images et compiler/minifier le Sass.",
-
-    "exp.eyebrow": "IV. Parcours",
-    "exp.title": "Mon <em>parcours</em>",
-    "exp.1.date": "2025 — auj.",
-    "exp.1.role": "Tech lead · développeur full-stack",
-    "exp.1.desc":
-      "Maintenance applicative de niveau 3 sur Millenium, l'application de gestion immobilière de Foncia (7 000 utilisateurs) : analyse des causes racines, correctifs en production, monitoring. Tech lead depuis novembre 2025.",
-    "exp.2.role": "Lead dev full-stack — conseil",
-    "exp.2.m1":
-      "Refonte d'une app de gestion des stocks utilisée par des milliers de professionnels, en lead d'une équipe de 5 devs.",
-    "exp.2.m2":
-      "Refonte de la plateforme de gestion SILO, dans le secteur de l'énergie.",
-    "exp.3.role": "Du front-end au full-stack — conseil",
-    "exp.3.m1":
-      "Refonte du site e-commerce et design system en lit-element (3 ans).",
-    "exp.3.m2": "Refonte du tunnel de commande en Next.js.",
-    "exp.3.m3":
-      "Six applications internes : recrutement, RH, data (MDM), ciblage marketing par machine learning.",
-    "exp.3.m4.label": "Aussi",
-    "exp.4.role": "Développeur front-end — conseil",
-    "exp.4.m1":
-      "Plateforme de supervision sur la suite Elastic et plugins Kibana, puis plateforme d'intégration continue dans le cloud.",
-    "exp.5.role": "Diplôme d'ingénieur, informatique",
-    "exp.5.desc":
-      "Titre RNCP niveau 1 « Expert en informatique et systèmes d'information » : systèmes & réseaux, développement applicatif, bases de données, gestion de projet.",
-    "exp.5.stack": "Formation",
     "exp.more": "Parcours détaillé sur LinkedIn ↗",
-
-    "contact.eyebrow": "V. Contact",
-    "contact.title":
-      "Un projet en tête ? <em>Parlons-en autour d'un cappuccino.</em>",
-    "contact.body":
-      "Missions freelance, builds produit, audits techniques — je réponds généralement sous 24h. Basé à Lille, télétravail dans toute l'Europe.",
-
+    "contact.title": "Un projet en tête ? <em>Parlons-en autour d'un cappuccino.</em>",
+    "contact.body": "Ouvert aux missions ponctuelles. Je réponds généralement sous 24h. Basé à Lille, télétravail en Europe.",
     "footer.copy": "Charles Lamarque · Conçu à Lille",
+    "grain.eye": "I. Le grain",
+    "grain.title": "Développeur, <em>devenu FDE</em>.",
+    "grain.body": "Plus de dix ans à développer en ESN. Puis l'IA a changé mon rôle : le code s'écrit plus vite, comprendre le besoin compte davantage. Un FDE, c'est un ingénieur qui s'installe dans l'équipe du client, part de ses vrais problèmes, puis construit la solution avec elle jusqu'à la mise en service.",
+    "grain.meta": "Premiers pas chez Vertbaudet en 2014 · titre RNCP niveau 1, EPSI · 20+ projets livrés",
+    "sncf.eye": "2016 — 2017 · SNCF, Sogeti",
+    "sncf.title": "J'apprends à <em>voir</em> ce qui se passe.",
+    "sncf.body": "À la SNCF, une plateforme de supervision de bout en bout sur la suite Elastic, avec des plugins Kibana. Chez Sogeti, une plateforme d'intégration continue dans le cloud.",
+    "sncf.meta": "Sogeti (Capgemini) · AngularJS · Angular · Elastic",
+    "adeo.eye": "2018 — 2020 · ADEO",
+    "adeo.title": "J'apprends à <em>construire</em> de A à Z.",
+    "adeo.body": "Six applications internes : recrutement, entretiens annuels, communication RH, données, avis produits et ciblage marketing par machine learning. De l'architecture aux tests et à la CI/CD.",
+    "adeo.meta": "Ineat · Vue · Angular · Node · Cypress · aussi Vitodoc, Voyages ELD, SBE Global",
+    "commerce.eye": "2020 — 2023 · Boulanger, Kiabi",
+    "commerce.title": "J'apprends à <em>vendre</em> en ligne.",
+    "commerce.body": "Trois ans côté front chez Boulanger : la refonte du site e-commerce, de nouvelles fonctionnalités et le design system. Puis la refonte du tunnel de commande de Kiabi.",
+    "commerce.meta": "Ineat · React · Next.js · lit-element · GraphQL",
+    "stock.eye": "2024 · Eleneo, Auchan Retail",
+    "stock.title": "J'apprends à <em>refondre</em> des outils métier.",
+    "stock.body": "Chez Eleneo, développeur front sur la plateforme SILO, dans l'énergie, avec un autre dev front. Chez Auchan, lead dev dans une équipe de 5, sur la gestion des stocks de milliers d'utilisateurs.",
+    "stock.meta": "Sully Group · Vue 3 · NestJS · Google Cloud · TypeScript",
+    "foncia.eye": "2025 — aujourd'hui · Foncia",
+    "foncia.title": "Je mène une équipe, <em>agents IA</em> à l'appui.",
+    "foncia.body": "Depuis novembre 2025, tech lead d'une dizaine de développeurs sur Millenium, l'application métier de Foncia, aux nombreux utilisateurs en France. Priorités, revues de code, causes racines, et des agents, skills et commandes pour outiller la maintenance.",
+    "foncia.meta": "Infogène · Node · React · TypeScript · GitLab CI · Datadog",
+    "services.eye": "II. Services",
+    "services.1.t": "L'espresso : MVP & build produit",
+    "services.1.d": "D'une idée à une v1 livrable et soignée, en semaines et pas en mois.",
+    "services.2.t": "Le cappuccino : renfort ponctuel",
+    "services.2.d": "Un dev full-stack senior en appui de votre équipe : features, qualité, mentorat.",
+    "services.3.t": "La dégustation : audit & refactor",
+    "services.3.d": "Revue de code, performance et UX, avec un plan d'actions priorisé.",
+    "badminton.eye": "III. À la carte",
+    "badminton.body": "Organiser et gérer sessions, joueurs et matchs de badminton, pour fluidifier la coordination du club et des événements.",
+    "badminton.meta": "Next.js · PWA",
+    "hubmovies.eye": "III. À la carte",
+    "hubmovies.body": "Une application mobile-first pour gérer films et séries.",
+    "hubmovies.meta": "Nuxt · Firebase · PWA",
+    "contelune.eye": "III. À la carte",
+    "contelune.body": "Des histoires du soir pour enfants : on choisit un thème et des héros, une IA locale raconte à voix haute une histoire illustrée, chapitre par chapitre.",
+    "contelune.meta": "Projet perso · Next.js · Ollama · FLUX",
+    "crema.eye": "III. À la carte",
+    "crema.body": "Un suivi de budget et de patrimoine qui explique simplement : budget du mois, relevés bancaires, comptes, crédits et bilan mensuel.",
+    "crema.meta": "Projet perso · React · Vite · Supabase",
+    "oss.eye": "III. À la carte",
+    "oss.title": "Et de l'<em>open source</em>",
+    "oss.1": "Colore une métrique Kibana selon son état de santé.",
+    "oss.2": "Plateforme de gestion de collaborateurs.",
+    "oss.3": "Installe automatiquement des plugins Kibana 5.",
+    "oss.4": "Gulpfile pour optimiser les images et compiler le Sass.",
+    "contact.eye": "IV. Contact",
   },
-
   en: {
     "nav.skip": "Skip to content",
     "nav.services": "Services",
     "nav.work": "Work",
     "nav.experience": "Experience",
     "nav.cta": "Get in touch",
-
-    "hero.available": "Available for freelance",
+    "hero.available": "Open to short missions",
     "hero.meta": "10+ yrs in consulting · Lille",
-    "hero.title": "I build web products that are <em>fast, reliable</em> &amp; beautiful.",
-    "hero.body":
-      "I'm Charles, a full-stack JavaScript developer. <strong>Over ten years</strong> delivering for retail &amp; e-commerce, real estate, energy and transport — from idea to production, no bloat.",
+    "hero.title": "AI is best made <em>on site</em>, like good coffee.",
+    "hero.body": "I'm Charles, a <em>forward deployed engineer</em> (FDE): I work inside your team, with your tools, all the way to production.",
+    "hero.case": "On a current project, from ticket to merge request",
+    "brew.1.t": "Take the order",
+    "brew.1.d": "The ticket comes in. I keep the raw facts, no interpretation.",
+    "brew.2.t": "Pick the beans",
+    "brew.2.d": "One agent traces the cause or frames the need, through the code and the data.",
+    "brew.3.t": "Taste it blind",
+    "brew.3.d": "A second agent looks for another lead, without seeing the first.",
+    "brew.4.t": "Measure the dose",
+    "brew.4.d": "A plan with checkable criteria. Nothing runs without my approval.",
+    "brew.5.t": "Pull the shot",
+    "brew.5.d": "The test fails first, then the code makes it pass.",
+    "brew.6.t": "Serve",
+    "brew.6.d": "Reviewed locally, then the merge request goes to the team.",
     "hero.cta.work": "View my work",
     "hero.cta.talk": "Let's talk →",
-
-    "stats.years": "Years of experience",
-    "stats.projects": "Projects shipped",
-    "stats.stars": "GitHub stars",
-    "stats.coffees": "Cappuccinos per day",
-
-    "positioning.eyebrow": "I. Positioning",
-    "positioning.title": "Builder, <em>not just</em> coder.",
-    "positioning.body":
-      "A decade of consulting taught me that shipping code isn't enough. I think product, care about the business outcome and long-term maintainability — the way a reliable team member does. The result: apps that ship faster, scale cleaner and feel right to use.",
-    "about.daily": "Day to day",
-
-    "gh.langs": "GitHub languages",
-    "gh.repos": "repos",
-    "gh.stars": "stars",
-    "gh.followers": "followers",
-
-    "now.building.title": "Building",
-    "now.building.body":
-      "Badminton Manager, a web app to organize sessions, players and matches — in Next.js and TypeScript.",
-    "now.learning.title": "Learning",
-    "now.learning.body":
-      "React Server Components, edge runtimes and AI-assisted developer workflows.",
-    "now.exploring.title": "Exploring",
-    "now.exploring.body":
-      "Design systems, motion design and accessible UI patterns.",
-
-    "services.eyebrow": "II. Services",
-    "services.title": "How I can <em>help</em>",
-    "services.lead":
-      "Three ways we can work together. Every mission starts with a free discovery call to scope the right format.",
-    "services.popular": "Most asked",
-    "services.quote": "On request",
-    "services.cta": "Let's talk →",
-
-    "services.mvp.title": "MVP & product build",
-    "services.mvp.desc":
-      "From an idea to a polished, shippable v1. Modern stack, clean architecture, real users in weeks — not months.",
-    "services.mvp.b1": "Architecture & tech choices",
-    "services.mvp.b2": "Frontend, API & database",
-    "services.mvp.b3": "Hosting & CI/CD",
-
-    "services.dev.title": "Ongoing development",
-    "services.dev.desc":
-      "Embedded as a senior full-stack developer in your team. Ship features, raise quality, mentor juniors when needed.",
-    "services.dev.b1": "Feature delivery & code reviews",
-    "services.dev.b2": "Frontend & backend coverage",
-    "services.dev.b3": "Async-friendly, remote-first",
-
-    "services.audit.title": "Audit & refactor",
-    "services.audit.desc":
-      "Code review, performance & UX audit of an existing app, with a prioritized action plan. Optional implementation.",
-    "services.audit.b1": "Architecture & code review",
-    "services.audit.b2": "Performance & SEO",
-    "services.audit.b3": "Written report & roadmap",
-
-    "work.eyebrow": "III. Work",
-    "work.title": "Things I've <em>built</em>",
-    "work.lead":
-      "A selection of favorite projects, from user interfaces to backend architecture.",
+    "services.title": "Three ways to <em>order</em>",
     "work.cta": "All projects ↗",
-
-    "repo.badminton":
-      "Organize and manage badminton sessions, players and matches — built to streamline club and event coordination.",
-    "repo.hubmovies":
-      "A mobile-first application for managing films and series.",
-    "repo.contelune":
-      "Interactive bedtime stories for kids: pick a theme and heroes, and a local AI reads aloud an illustrated story, chapter by chapter.",
-    "repo.crema":
-      "Budget and net-worth tracker that explains things simply: monthly budget, bank statement import, accounts, loans and monthly review.",
-    "work.local": "Personal project · local",
-
-    "oss.kibana_health":
-      "Kibana 4.x to 7.x plugin that colors a metric according to its expected health state.",
-    "oss.angular_dashboard": "Employee management platform.",
-    "oss.kibana_installer":
-      "Node script to automatically install Kibana 5 plugins.",
-    "oss.workflow":
-      "Fast Gulpfile to optimize images and compile/minify Sass.",
-
-    "exp.eyebrow": "IV. Experience",
-    "exp.title": "My <em>journey</em>",
-    "exp.1.date": "2025 — now",
-    "exp.1.role": "Tech lead · full-stack developer",
-    "exp.1.desc":
-      "Level-3 application maintenance on Millenium, Foncia's real-estate management platform (7,000 users): root-cause analysis, production fixes, monitoring. Tech lead since November 2025.",
-    "exp.2.role": "Lead full-stack developer — consulting",
-    "exp.2.m1":
-      "Rebuilt a stock-management app used by thousands of professionals, leading a team of 5 developers.",
-    "exp.2.m2": "Rebuilt the SILO management platform, in the energy sector.",
-    "exp.3.role": "From front-end to full-stack — consulting",
-    "exp.3.m1":
-      "E-commerce site redesign and lit-element design system (3 years).",
-    "exp.3.m2": "Checkout funnel rebuild in Next.js.",
-    "exp.3.m3":
-      "Six internal apps: recruiting, HR, data (MDM), machine-learning marketing targeting.",
-    "exp.3.m4.label": "Also",
-    "exp.4.role": "Front-end developer — consulting",
-    "exp.4.m1":
-      "End-to-end monitoring platform on the Elastic stack and Kibana plugins, then a cloud continuous-integration platform.",
-    "exp.5.role": "Engineering degree, Computer Science",
-    "exp.5.desc":
-      "RNCP level-1 title \"IT & information systems expert\": systems & networks, application development, databases, project management.",
-    "exp.5.stack": "Education",
-    "exp.more": "Full background on LinkedIn ↗",
-
-    "contact.eyebrow": "V. Contact",
-    "contact.title":
-      "Got a project in mind? <em>Let's talk over a cappuccino.</em>",
-    "contact.body":
-      "Freelance missions, product builds, technical audits — I usually reply within 24h. Based in Lille, working remotely across Europe.",
-
+    "exp.more": "Full career on LinkedIn ↗",
+    "contact.title": "Got a project in mind? <em>Let's talk over a cappuccino.</em>",
+    "contact.body": "Open to short missions. I usually reply within 24 hours. Based in Lille, remote across Europe.",
     "footer.copy": "Charles Lamarque · Made in Lille",
+    "grain.eye": "I. The bean",
+    "grain.title": "Developer, <em>turned FDE</em>.",
+    "grain.body": "Over ten years of consulting as a developer. Then AI changed my role: code gets written faster, so understanding the need matters more. An FDE is an engineer who joins the client's team, starts from its real problems, then builds the solution with them, all the way to production.",
+    "grain.meta": "First steps at Vertbaudet in 2014 · RNCP level 1 degree, EPSI · 20+ projects shipped",
+    "sncf.eye": "2016 — 2017 · SNCF, Sogeti",
+    "sncf.title": "I learn to <em>see</em> what's going on.",
+    "sncf.body": "At SNCF, an end-to-end monitoring platform on the Elastic stack, with Kibana plugins. At Sogeti, a continuous integration platform in the cloud.",
+    "sncf.meta": "Sogeti (Capgemini) · AngularJS · Angular · Elastic",
+    "adeo.eye": "2018 — 2020 · ADEO",
+    "adeo.title": "I learn to <em>build</em> from A to Z.",
+    "adeo.body": "Six internal apps: hiring, annual reviews, HR communication, data, product feedback and machine-learning marketing targeting. From architecture to tests and CI/CD.",
+    "adeo.meta": "Ineat · Vue · Angular · Node · Cypress · also Vitodoc, Voyages ELD, SBE Global",
+    "commerce.eye": "2020 — 2023 · Boulanger, Kiabi",
+    "commerce.title": "I learn to <em>sell</em> online.",
+    "commerce.body": "Three years on Boulanger's front end: the e-commerce redesign, new features and the design system. Then the redesign of Kiabi's checkout.",
+    "commerce.meta": "Ineat · React · Next.js · lit-element · GraphQL",
+    "stock.eye": "2024 · Eleneo, Auchan Retail",
+    "stock.title": "I learn to <em>rebuild</em> business tools.",
+    "stock.body": "At Eleneo, front-end developer on the SILO platform, in energy, with one other front-end dev. At Auchan, lead dev in a team of 5, on stock management for thousands of users.",
+    "stock.meta": "Sully Group · Vue 3 · NestJS · Google Cloud · TypeScript",
+    "foncia.eye": "2025 — today · Foncia",
+    "foncia.title": "I lead a team, <em>AI agents</em> at hand.",
+    "foncia.body": "Since November 2025, tech lead of about ten developers on Millenium, Foncia's business application, with many users across France. Priorities, code reviews, root causes, and agents, skills and commands to equip maintenance work.",
+    "foncia.meta": "Infogène · Node · React · TypeScript · GitLab CI · Datadog",
+    "services.eye": "II. Services",
+    "services.1.t": "The espresso: MVP & product build",
+    "services.1.d": "From an idea to a polished, shippable v1, in weeks, not months.",
+    "services.2.t": "The cappuccino: short-term support",
+    "services.2.d": "A senior full-stack dev backing up your team: features, quality, mentoring.",
+    "services.3.t": "The tasting: audit & refactor",
+    "services.3.d": "Code, performance and UX review, with a prioritized action plan.",
+    "badminton.eye": "III. On the menu",
+    "badminton.body": "Organize and manage badminton sessions, players and matches, to make club and event coordination smoother.",
+    "badminton.meta": "Next.js · PWA",
+    "hubmovies.eye": "III. On the menu",
+    "hubmovies.body": "A mobile-first app to manage movies and TV shows.",
+    "hubmovies.meta": "Nuxt · Firebase · PWA",
+    "contelune.eye": "III. On the menu",
+    "contelune.body": "Bedtime stories for children: pick a theme and heroes, and a local AI tells an illustrated story out loud, chapter by chapter.",
+    "contelune.meta": "Personal project · Next.js · Ollama · FLUX",
+    "crema.eye": "III. On the menu",
+    "crema.body": "Budget and wealth tracking, explained simply: monthly budget, bank statements, accounts, loans and monthly review.",
+    "crema.meta": "Personal project · React · Vite · Supabase",
+    "oss.eye": "III. On the menu",
+    "oss.title": "And some <em>open source</em>",
+    "oss.1": "Colors a Kibana metric by its health status.",
+    "oss.2": "Employee management platform.",
+    "oss.3": "Installs Kibana 5 plugins automatically.",
+    "oss.4": "Gulpfile to optimize images and compile Sass.",
+    "contact.eye": "IV. Contact",
   },
 }
 

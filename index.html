@@ -2,42 +2,42 @@
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <title>Charles Lamarque — Développeur full-stack JavaScript</title>
+    <title>Charles Lamarque — Forward Deployed Engineer (FDE)</title>
     <meta name="author" content="Charles Lamarque" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#F5EEE3" />
-    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#17100c" />
+    <meta name="color-scheme" content="dark" />
     <meta
       name="description"
-      content="Charles Lamarque — Développeur full-stack JavaScript à Lille. 10+ ans en ESN pour le retail, l'immobilier, l'énergie et le transport. Disponible en freelance."
+      content="Charles Lamarque, forward deployed engineer (FDE) et tech lead à Lille. J'intègre l'IA dans vos équipes, avec vos outils, jusqu'à la mise en service. 10+ ans en ESN."
     />
-    <meta name="keywords" content="freelance, full-stack, JavaScript, TypeScript, React, Next.js, Node.js, Lille, France, web developer" />
+    <meta name="keywords" content="forward deployed engineer, agents IA, missions ponctuelles, full-stack, JavaScript, TypeScript, React, Next.js, Node.js, Lille, France, web developer" />
     <link rel="canonical" href="https://clamarque.github.io/" />
 
     <!-- Open Graph / LinkedIn -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Charles Lamarque" />
     <meta property="og:url" content="https://clamarque.github.io/" />
-    <meta property="og:title" content="Charles Lamarque — Développeur full-stack JavaScript" />
+    <meta property="og:title" content="Charles Lamarque — Forward Deployed Engineer (FDE)" />
     <meta
       property="og:description"
-      content="Développeur full-stack JavaScript à Lille. 10+ ans en ESN pour le retail, l'immobilier, l'énergie et le transport. Disponible en freelance."
+      content="L'IA se prépare sur place, comme un bon café. Forward deployed engineer (FDE) et tech lead à Lille, 10+ ans en ESN."
     />
-    <meta property="og:image" content="https://clamarque.github.io/img/og-image.png" />
+    <meta property="og:image" content="https://clamarque.github.io/img/og-image.png?v=4" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Charles Lamarque — Développeur full-stack JS, Lille" />
+    <meta property="og:image:alt" content="L'IA se prépare sur place, comme un bon café. Charles Lamarque, Lille" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:locale:alternate" content="en_US" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Charles Lamarque — Développeur full-stack JavaScript" />
+    <meta name="twitter:title" content="Charles Lamarque — Forward Deployed Engineer (FDE)" />
     <meta
       name="twitter:description"
-      content="Développeur full-stack JavaScript à Lille. 10+ ans en ESN pour le retail, l'immobilier, l'énergie et le transport. Disponible en freelance."
+      content="L'IA se prépare sur place, comme un bon café. Forward deployed engineer (FDE) et tech lead à Lille, 10+ ans en ESN."
     />
-    <meta name="twitter:image" content="https://clamarque.github.io/img/og-image.png" />
+    <meta name="twitter:image" content="https://clamarque.github.io/img/og-image.png?v=4" />
 
     <!-- Favicons -->
     <link rel="icon" href="img/favicon.ico" sizes="any" />
@@ -51,15 +51,15 @@
       "@type": "Person",
       "name": "Charles Lamarque",
       "url": "https://clamarque.github.io/",
-      "image": "https://clamarque.github.io/img/og-image.png",
-      "jobTitle": "Full-Stack JavaScript Developer",
-      "description": "Full-stack JavaScript developer based in Lille, France. 10+ years of consulting experience (ESN) delivering for clients across retail, real estate, energy and transport. Available for freelance.",
+      "image": "https://clamarque.github.io/img/og-image.png?v=4",
+      "jobTitle": "Forward Deployed Engineer",
+      "description": "Forward deployed engineer and tech lead based in Lille, France. 10+ years of consulting experience (ESN) delivering for clients across retail, real estate, energy and transport. Open to short missions.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Lille",
         "addressCountry": "FR"
       },
-      "knowsAbout": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "NestJS", "Vue", "Nuxt"],
+      "knowsAbout": ["AI agents", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "NestJS", "Vue", "Nuxt"],
       "sameAs": [
         "https://github.com/Clamarque",
         "https://www.linkedin.com/in/charleslamarque"
@@ -77,7 +77,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <!-- Critical CSS first (1st-party, fast) -->
-    <link rel="stylesheet" href="css/style.css?v=2026.31" />
+    <link rel="stylesheet" href="css/style.css?v=2026.37" />
 
     <!-- Fonts: load non-render-blocking -->
     <link
@@ -145,9 +145,9 @@
           <span class="brand__name">Charles Lamarque</span>
         </a>
         <nav class="nav" aria-label="Navigation principale">
+          <a href="#section-experience" class="nav__link" data-i18n="nav.experience">Parcours</a>
           <a href="#section-services" class="nav__link" data-i18n="nav.services">Services</a>
           <a href="#section-portfolio" class="nav__link" data-i18n="nav.work">Projets</a>
-          <a href="#section-experience" class="nav__link" data-i18n="nav.experience">Parcours</a>
           <button
             type="button"
             class="lang-toggle mono"
@@ -168,38 +168,57 @@
       </div>
     </header>
 
+    <canvas id="scene" aria-hidden="true"></canvas>
+
     <main id="main">
       <!-- 2. Hero -->
       <section class="hero" id="top">
-        <div class="container">
-          <p class="hero__meta mono reveal">
+        <div class="container hero__view">
+          <div>
+          <p class="hero__meta mono">
             <span class="hero__meta-item">
               <span class="dot" aria-hidden="true"></span>
-              <span data-i18n="hero.available">Disponible en freelance</span>
+              <span data-i18n="hero.available">Ouvert aux missions ponctuelles</span>
             </span>
             <span class="hero__meta-sep" aria-hidden="true"></span>
             <span data-i18n="hero.meta">10+ ans en ESN · Lille</span>
           </p>
 
-          <h1 class="reveal" data-i18n-html="hero.title">
-            Je conçois des produits web <em>rapides, fiables</em> et beaux.
-          </h1>
-
-          <div class="reveal">
-            <hr class="rule hero__rule" />
-            <div class="hero__bottom">
-              <p class="hero__body" data-i18n-html="hero.body">
-                Je suis Charles, développeur full-stack JavaScript.
-                <strong>Plus de dix ans</strong> à livrer pour le retail &amp;
-                l'e-commerce, l'immobilier, l'énergie et le transport — de
-                l'idée à la production, sans superflu.
-              </p>
+            <h1 data-i18n-html="hero.title">L'IA se prépare <em>sur place</em>, comme un bon café.</h1>
+            <p class="hero__body" data-i18n-html="hero.body">Je suis Charles, <em>forward deployed engineer</em> (FDE) : je travaille dans vos équipes, avec vos outils, jusqu'à la mise en service.</p>
+            <h2 class="hero__case" data-i18n="hero.case">Sur une mission en cours, du ticket à la merge request</h2>
+            <ol class="brew" id="brew">
+              <li>
+                <b data-i18n="brew.1.t">Prendre la commande</b>
+                <p><span data-i18n="brew.1.d">Le ticket arrive. J'en garde les faits bruts, sans interprétation.</span></p>
+              </li>
+              <li>
+                <b data-i18n="brew.2.t">Choisir le grain</b>
+                <p><span data-i18n="brew.2.d">Un agent remonte la cause ou cadre le besoin, code et données en main.</span></p>
+              </li>
+              <li>
+                <b data-i18n="brew.3.t">Goûter à l'aveugle</b>
+                <p><span data-i18n="brew.3.d">Un second agent cherche une autre piste, sans voir la première.</span></p>
+              </li>
+              <li>
+                <b data-i18n="brew.4.t">Doser</b>
+                <p><span data-i18n="brew.4.d">Un plan aux critères vérifiables. Rien ne s'exécute sans mon accord.</span></p>
+              </li>
+              <li>
+                <b data-i18n="brew.5.t">Extraire</b>
+                <p><span data-i18n="brew.5.d">Le test échoue d'abord, le code le fait passer ensuite.</span></p>
+              </li>
+              <li>
+                <b data-i18n="brew.6.t">Servir</b>
+                <p><span data-i18n="brew.6.d">Relecture en local, puis la merge request part à l'équipe.</span></p>
+              </li>
+            </ol>
               <div class="hero__actions">
                 <a href="#section-portfolio" class="btn btn--primary" data-i18n="hero.cta.work"
                   >Voir mes projets</a
                 >
                 <a
-                  href="mailto:clamarque.dev@gmail.com?subject=Projet%20freelance"
+                  href="mailto:clamarque.dev@gmail.com?subject=Mission%20ponctuelle"
                   class="btn btn--secondary"
                   data-i18n="hero.cta.talk"
                   >Discutons-en →</a
@@ -221,477 +240,167 @@
                   ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin" /></svg
                 ></a>
               </div>
-            </div>
+          </div>
+          <div class="hero__art" id="hero-art"></div>
+        </div>
+      </section>
+
+      <!-- Le récit : chaque étape porte la forme que prennent les particules (js/scene.js) -->
+      <section class="beat" data-shape="bean" id="section-about">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="grain.eye">I. Le grain</p>
+            <h2 data-i18n-html="grain.title">Développeur, <em>devenu FDE</em>.</h2>
+            <p class="beat__body" data-i18n="grain.body">Plus de dix ans à développer en ESN. Puis l'IA a changé mon rôle : le code s'écrit plus vite, comprendre le besoin compte davantage. Un FDE, c'est un ingénieur qui s'installe dans l'équipe du client, part de ses vrais problèmes, puis construit la solution avec elle jusqu'à la mise en service.</p>
+            <p class="beat__meta" data-i18n="grain.meta">Premiers pas chez Vertbaudet en 2014 · titre RNCP niveau 1, EPSI · 20+ projets livrés</p>
           </div>
         </div>
       </section>
 
-      <!-- 3. Bandeau chiffres -->
-      <section class="stats" id="section-stats" aria-label="Chiffres clés">
-        <div class="container">
-          <ul class="stats__list">
-            <li class="stats__item">
-              <span class="stats__num"><span id="stats-years">10</span>+</span>
-              <span class="stats__label mono" data-i18n="stats.years">Années d'expérience</span>
-            </li>
-            <li class="stats__item">
-              <span class="stats__num" id="stats-projects">20+</span>
-              <span class="stats__label mono" data-i18n="stats.projects">Projets livrés</span>
-            </li>
-            <li class="stats__item">
-              <span class="stats__num" id="stats-stars">126</span>
-              <span class="stats__label mono" data-i18n="stats.stars">Étoiles GitHub</span>
-            </li>
-            <li class="stats__item">
-              <span class="stats__num"><em>∞</em></span>
-              <span class="stats__label mono" data-i18n="stats.coffees">Cappuccinos par jour</span>
-            </li>
-          </ul>
+      <section class="beat" data-shape="train" id="section-experience">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="sncf.eye">2016 — 2017 · SNCF, Sogeti</p>
+            <h2 data-i18n-html="sncf.title">J'apprends à <em>voir</em> ce qui se passe.</h2>
+            <p class="beat__body" data-i18n="sncf.body">À la SNCF, une plateforme de supervision de bout en bout sur la suite Elastic, avec des plugins Kibana. Chez Sogeti, une plateforme d'intégration continue dans le cloud.</p>
+            <p class="beat__meta" data-i18n="sncf.meta">Sogeti (Capgemini) · AngularJS · Angular · Elastic</p>
+          </div>
         </div>
       </section>
 
-      <!-- 4. Positionnement + À propos -->
-      <section class="section" id="section-about">
-        <div class="container about">
-          <div class="reveal">
-            <span class="eyebrow" data-i18n="positioning.eyebrow">I. Positionnement</span>
-            <h2 class="h2" data-i18n-html="positioning.title">
-              Builder, <em>pas juste</em> développeur.
-            </h2>
-            <p class="about__body" data-i18n="positioning.body">
-              Dix ans de conseil m'ont appris que livrer du code ne suffit pas.
-              Je pense produit, je me soucie du résultat business et de la
-              maintenabilité long terme — comme un membre d'équipe fiable. Le
-              résultat : des apps livrées plus vite, qui scalent proprement et
-              qui font plaisir à utiliser.
-            </p>
+      <section class="beat" data-shape="house">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="adeo.eye">2018 — 2020 · ADEO</p>
+            <h2 data-i18n-html="adeo.title">J'apprends à <em>construire</em> de A à Z.</h2>
+            <p class="beat__body" data-i18n="adeo.body">Six applications internes : recrutement, entretiens annuels, communication RH, données, avis produits et ciblage marketing par machine learning. De l'architecture aux tests et à la CI/CD.</p>
+            <p class="beat__meta" data-i18n="adeo.meta">Ineat · Vue · Angular · Node · Cypress · aussi Vitodoc, Voyages ELD, SBE Global</p>
           </div>
+        </div>
+      </section>
 
-          <div class="reveal">
-            <span class="about__label mono" data-i18n="about.daily">Au quotidien</span>
-            <ul class="pills" aria-label="Technologies">
-              <li class="pill">TypeScript</li>
-              <li class="pill">React</li>
-              <li class="pill">Next.js</li>
-              <li class="pill">Vue · Nuxt</li>
-              <li class="pill">Node.js</li>
-              <li class="pill">Tailwind CSS</li>
-              <li class="pill">Sass</li>
-              <li class="pill">styled-components</li>
-              <li class="pill">Cypress</li>
-              <li class="pill">Jest</li>
-              <li class="pill">Cucumber</li>
-              <li class="pill">Firebase</li>
+      <section class="beat" data-shape="bag">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="commerce.eye">2020 — 2023 · Boulanger, Kiabi</p>
+            <h2 data-i18n-html="commerce.title">J'apprends à <em>vendre</em> en ligne.</h2>
+            <p class="beat__body" data-i18n="commerce.body">Trois ans côté front chez Boulanger : la refonte du site e-commerce, de nouvelles fonctionnalités et le design system. Puis la refonte du tunnel de commande de Kiabi.</p>
+            <p class="beat__meta" data-i18n="commerce.meta">Ineat · React · Next.js · lit-element · GraphQL</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="beat" data-shape="boxes">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="stock.eye">2024 · Eleneo, Auchan Retail</p>
+            <h2 data-i18n-html="stock.title">J'apprends à <em>refondre</em> des outils métier.</h2>
+            <p class="beat__body" data-i18n="stock.body">Chez Eleneo, développeur front sur la plateforme SILO, dans l'énergie, avec un autre dev front. Chez Auchan, lead dev dans une équipe de 5, sur la gestion des stocks de milliers d'utilisateurs.</p>
+            <p class="beat__meta" data-i18n="stock.meta">Sully Group · Vue 3 · NestJS · Google Cloud · TypeScript</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="beat" data-shape="building">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="foncia.eye">2025 — aujourd'hui · Foncia</p>
+            <h2 data-i18n-html="foncia.title">Je mène une équipe, <em>agents IA</em> à l'appui.</h2>
+            <p class="beat__body" data-i18n="foncia.body">Depuis novembre 2025, tech lead d'une dizaine de développeurs sur Millenium, l'application métier de Foncia, aux nombreux utilisateurs en France. Priorités, revues de code, causes racines, et des agents, skills et commandes pour outiller la maintenance.</p>
+            <p class="beat__meta" data-i18n="foncia.meta">Infogène · Node · React · TypeScript · GitLab CI · Datadog</p>
+            <a href="https://www.linkedin.com/in/charleslamarque" target="_blank" rel="noopener" class="link" data-i18n="exp.more">Parcours détaillé sur LinkedIn ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="beat" data-shape="cups" id="section-services">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="services.eye">II. Services</p>
+            <h2 data-i18n-html="services.title">Trois façons de <em>commander</em></h2>
+            <ul class="beat__list">
+              <li><h3 data-i18n="services.1.t">L'espresso : MVP &amp; build produit</h3><p data-i18n="services.1.d">D'une idée à une v1 livrable et soignée, en semaines et pas en mois.</p></li>
+              <li><h3 data-i18n="services.2.t">Le cappuccino : renfort ponctuel</h3><p data-i18n="services.2.d">Un dev full-stack senior en appui de votre équipe : features, qualité, mentorat.</p></li>
+              <li><h3 data-i18n="services.3.t">La dégustation : audit &amp; refactor</h3><p data-i18n="services.3.d">Revue de code, performance et UX, avec un plan d'actions priorisé.</p></li>
             </ul>
-
-            <div class="card gh-card" aria-label="Statistiques GitHub">
-              <header class="gh-card__head mono">
-                <span data-i18n="gh.langs">Langages GitHub</span>
-                <a
-                  href="https://github.com/Clamarque"
-                  target="_blank"
-                  rel="noopener"
-                  class="gh-card__link"
-                  >@Clamarque ↗</a
-                >
-              </header>
-              <ul class="gh-langs" id="gh-langs">
-                <li class="gh-lang">
-                  <span>TypeScript</span>
-                  <span class="gh-lang__bar" style="--w: 48%; --c: var(--bar-1)"></span>
-                  <span class="gh-lang__pct mono">48 %</span>
-                </li>
-                <li class="gh-lang">
-                  <span>CSS</span>
-                  <span class="gh-lang__bar" style="--w: 30%; --c: var(--bar-2)"></span>
-                  <span class="gh-lang__pct mono">30 %</span>
-                </li>
-                <li class="gh-lang">
-                  <span>HTML</span>
-                  <span class="gh-lang__bar" style="--w: 20%; --c: var(--bar-3)"></span>
-                  <span class="gh-lang__pct mono">20 %</span>
-                </li>
-              </ul>
-              <ul class="gh-card__stats">
-                <li><span class="gh-card__num" id="gh-repos">20</span> <span data-i18n="gh.repos">dépôts</span></li>
-                <li><span class="gh-card__num" id="gh-stars">126</span> <span data-i18n="gh.stars">étoiles</span></li>
-                <li><span class="gh-card__num" id="gh-followers">30</span> <span data-i18n="gh.followers">abonnés</span></li>
-              </ul>
-            </div>
+            <a class="btn btn--primary" href="mailto:clamarque.dev@gmail.com?subject=Mission%20ponctuelle" data-i18n="hero.cta.talk">Discutons-en →</a>
           </div>
         </div>
       </section>
 
-      <!-- 5. En ce moment -->
-      <section class="section now" id="section-now" aria-label="En ce moment">
-        <div class="container now__grid reveal">
-          <div>
-            <span class="now__label mono" data-i18n="now.building.title">Je construis</span>
-            <p class="now__text" data-i18n-html="now.building.body">
-              Badminton Manager, une web app pour organiser sessions, joueurs
-              et matchs — en Next.js et TypeScript.
-            </p>
-          </div>
-          <div>
-            <span class="now__label mono" data-i18n="now.learning.title">J'apprends</span>
-            <p class="now__text" data-i18n="now.learning.body">
-              React Server Components, runtimes edge et workflows de dev
-              assistés par IA.
-            </p>
-          </div>
-          <div>
-            <span class="now__label mono" data-i18n="now.exploring.title">J'explore</span>
-            <p class="now__text" data-i18n="now.exploring.body">
-              Design systems, motion design et patterns d'UI accessibles.
-            </p>
+      <section class="beat" data-shape="shuttle" id="section-portfolio">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="badminton.eye">III. À la carte</p>
+            <h2><a href="https://badminton-manager.clamarque-dev.workers.dev/" target="_blank" rel="noopener">Badminton Manager <span aria-hidden="true">↗</span></a></h2>
+            <p class="beat__body" data-i18n="badminton.body">Organiser et gérer sessions, joueurs et matchs de badminton, pour fluidifier la coordination du club et des événements.</p>
+            <p class="beat__meta" data-i18n="badminton.meta">Next.js · PWA</p>
+            <img class="beat__shot" src="img/badminton.webp" alt="" width="1440" height="900" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
 
-      <!-- 6. Services -->
-      <section class="section services" id="section-services">
-        <div class="container">
-          <div class="section-head reveal">
-            <div>
-              <span class="eyebrow" data-i18n="services.eyebrow">II. Services</span>
-              <h2 data-i18n-html="services.title">Comment je peux <em>aider</em></h2>
-            </div>
-            <p class="section-head__lead" data-i18n="services.lead">
-              Trois façons de travailler ensemble. Chaque mission démarre par
-              un appel découverte gratuit pour cadrer le bon format.
-            </p>
-          </div>
-
-          <div class="services__grid reveal">
-            <article class="service">
-              <div class="service__top">
-                <span class="service__num">01</span>
-              </div>
-              <h3 data-i18n="services.mvp.title">MVP &amp; build produit</h3>
-              <p class="service__desc" data-i18n="services.mvp.desc">
-                D'une idée à une v1 livrable et soignée. Stack moderne,
-                architecture propre, vrais utilisateurs en semaines — pas en
-                mois.
-              </p>
-              <ul class="service__list">
-                <li data-i18n="services.mvp.b1">Architecture &amp; choix techniques</li>
-                <li data-i18n="services.mvp.b2">Frontend, API &amp; base de données</li>
-                <li data-i18n="services.mvp.b3">Hébergement &amp; CI/CD</li>
-              </ul>
-              <div class="service__foot">
-                <span class="service__quote" data-i18n="services.quote">Sur devis</span>
-                <a
-                  class="service__cta"
-                  href="mailto:clamarque.dev@gmail.com?subject=MVP%20%26%20build%20produit"
-                  data-i18n="services.cta"
-                  >Discutons-en →</a
-                >
-              </div>
-            </article>
-
-            <article class="service service--feature">
-              <div class="service__top">
-                <span class="service__num">02</span>
-                <span class="service__badge mono" data-i18n="services.popular">Le plus demandé</span>
-              </div>
-              <h3 data-i18n="services.dev.title">Développement continu</h3>
-              <p class="service__desc" data-i18n="services.dev.desc">
-                Intégré comme dev full-stack senior dans votre équipe. Livrer
-                des features, hausser la qualité, mentorer les juniors si
-                besoin.
-              </p>
-              <ul class="service__list">
-                <li data-i18n="services.dev.b1">Livraison de features &amp; code reviews</li>
-                <li data-i18n="services.dev.b2">Couverture front &amp; back</li>
-                <li data-i18n="services.dev.b3">Async-friendly, full remote</li>
-              </ul>
-              <div class="service__foot">
-                <span class="service__quote" data-i18n="services.quote">Sur devis</span>
-                <a
-                  class="service__cta"
-                  href="mailto:clamarque.dev@gmail.com?subject=D%C3%A9veloppement%20continu"
-                  data-i18n="services.cta"
-                  >Discutons-en →</a
-                >
-              </div>
-            </article>
-
-            <article class="service">
-              <div class="service__top">
-                <span class="service__num">03</span>
-              </div>
-              <h3 data-i18n="services.audit.title">Audit &amp; refactor</h3>
-              <p class="service__desc" data-i18n="services.audit.desc">
-                Revue de code, audit performance &amp; UX d'une app existante,
-                avec un plan d'actions priorisé. Implémentation en option.
-              </p>
-              <ul class="service__list">
-                <li data-i18n="services.audit.b1">Revue architecture &amp; code</li>
-                <li data-i18n="services.audit.b2">Performance &amp; SEO</li>
-                <li data-i18n="services.audit.b3">Rapport écrit &amp; roadmap</li>
-              </ul>
-              <div class="service__foot">
-                <span class="service__quote" data-i18n="services.quote">Sur devis</span>
-                <a
-                  class="service__cta"
-                  href="mailto:clamarque.dev@gmail.com?subject=Audit%20%26%20refactor"
-                  data-i18n="services.cta"
-                  >Discutons-en →</a
-                >
-              </div>
-            </article>
+      <section class="beat" data-shape="clap">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="hubmovies.eye">III. À la carte</p>
+            <h2><a href="https://www.hubmovies.app/" target="_blank" rel="noopener">Hubmovies <span aria-hidden="true">↗</span></a></h2>
+            <p class="beat__body" data-i18n="hubmovies.body">Une application mobile-first pour gérer films et séries.</p>
+            <p class="beat__meta" data-i18n="hubmovies.meta">Nuxt · Firebase · PWA</p>
+            <img class="beat__shot" src="img/hubmovies.webp" alt="" width="1440" height="900" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
 
-      <!-- 7. Projets -->
-      <section class="section" id="section-portfolio">
-        <div class="container">
-          <div class="section-head reveal">
-            <div>
-              <span class="eyebrow" data-i18n="work.eyebrow">III. Projets</span>
-              <h2 data-i18n-html="work.title">Ce que j'ai <em>construit</em></h2>
-            </div>
-            <p class="section-head__lead" data-i18n="work.lead">
-              Une sélection de projets favoris, de l'interface utilisateur à
-              l'architecture backend.
-            </p>
+      <section class="beat" data-shape="moon">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="contelune.eye">III. À la carte</p>
+            <h2>Contelune</h2>
+            <p class="beat__body" data-i18n="contelune.body">Des histoires du soir pour enfants : on choisit un thème et des héros, une IA locale raconte à voix haute une histoire illustrée, chapitre par chapitre.</p>
+            <p class="beat__meta" data-i18n="contelune.meta">Projet perso · Next.js · Ollama · FLUX</p>
+            <img class="beat__shot" src="img/contelune.webp" alt="" width="1440" height="900" loading="lazy" decoding="async" />
           </div>
+        </div>
+      </section>
 
-          <div class="projects__grid reveal">
-            <a class="project" href="https://badminton-manager.clamarque-dev.workers.dev/" target="_blank" rel="noopener">
-              <div class="project__shot" aria-hidden="true">
-                <img src="img/badminton.webp" alt="" width="1440" height="900" loading="lazy" decoding="async" />
-              </div>
-              <div class="project__head">
-                <h3>Badminton Manager <span class="project__title-arrow" aria-hidden="true">↗</span></h3>
-                <span class="project__stack mono">Next.js · PWA</span>
-              </div>
-              <p class="project__desc" data-i18n="repo.badminton">
-                Organiser et gérer sessions, joueurs et matchs de badminton —
-                pensée pour fluidifier la coordination de club et d'événements.
-              </p>
-            </a>
-
-            <a class="project" href="https://www.hubmovies.app/" target="_blank" rel="noopener">
-              <div class="project__shot" aria-hidden="true">
-                <img src="img/hubmovies.webp" alt="" width="1440" height="900" loading="lazy" decoding="async" />
-              </div>
-              <div class="project__head">
-                <h3>Hubmovies <span class="project__title-arrow" aria-hidden="true">↗</span></h3>
-                <span class="project__stack mono">Nuxt · Firebase · PWA</span>
-              </div>
-              <p class="project__desc" data-i18n="repo.hubmovies">
-                Une application mobile-first pour gérer films et séries.
-              </p>
-            </a>
-
-            <article class="project">
-              <div class="project__shot" aria-hidden="true">
-                <img src="img/contelune.webp" alt="" width="1440" height="900" loading="lazy" decoding="async" />
-              </div>
-              <div class="project__head">
-                <h3>Contelune</h3>
-                <span class="project__stack mono">Next.js · Ollama · FLUX</span>
-              </div>
-              <p class="project__desc" data-i18n="repo.contelune">
-                Histoires du soir interactives pour enfants : on choisit un thème et des héros,
-                une IA locale raconte à voix haute une histoire illustrée, chapitre par chapitre.
-              </p>
-              <p class="project__note mono" data-i18n="work.local">Projet perso · local</p>
-            </article>
-
-            <article class="project">
-              <div class="project__shot" aria-hidden="true">
-                <img src="img/crema.webp" alt="" width="1440" height="900" loading="lazy" decoding="async" />
-              </div>
-              <div class="project__head">
-                <h3>Crema</h3>
-                <span class="project__stack mono">React · Vite · Supabase</span>
-              </div>
-              <p class="project__desc" data-i18n="repo.crema">
-                Suivi de budget et de patrimoine qui explique simplement : budget du mois,
-                import des relevés bancaires, comptes, crédits et bilan mensuel.
-              </p>
-              <p class="project__note mono" data-i18n="work.local">Projet perso · local</p>
-            </article>
+      <section class="beat" data-shape="coins">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="crema.eye">III. À la carte</p>
+            <h2>Crema</h2>
+            <p class="beat__body" data-i18n="crema.body">Un suivi de budget et de patrimoine qui explique simplement : budget du mois, relevés bancaires, comptes, crédits et bilan mensuel.</p>
+            <p class="beat__meta" data-i18n="crema.meta">Projet perso · React · Vite · Supabase</p>
+            <img class="beat__shot" src="img/crema.webp?v=2" alt="" width="1440" height="900" loading="lazy" decoding="async" />
           </div>
+        </div>
+      </section>
 
-          <div class="oss reveal">
-            <div class="oss__head">
-              <span class="mono">Open source</span>
-              <a
-                class="oss__all"
-                href="https://github.com/Clamarque?tab=repositories"
-                target="_blank"
-                rel="noopener"
-                data-i18n="work.cta"
-                >Tous les projets ↗</a
-              >
-            </div>
-            <ul class="oss__list">
-              <li>
-                <a class="oss__row" href="https://github.com/clamarque/kibana_health_metric_vis" target="_blank" rel="noopener">
-                  <span class="oss__name">kibana_health_metric_vis</span>
-                  <span class="oss__desc" data-i18n="oss.kibana_health">Plugin Kibana 4.x à 7.x qui colore une métrique selon l'état de santé prévu.</span>
-                  <span class="oss__meta mono" data-repo="kibana_health_metric_vis">46 ★ · HTML</span>
-                </a>
-              </li>
-              <li>
-                <a class="oss__row" href="https://github.com/clamarque/Angular2_Dashboard" target="_blank" rel="noopener">
-                  <span class="oss__name">Angular2_Dashboard</span>
-                  <span class="oss__desc" data-i18n="oss.angular_dashboard">Plateforme de gestion de collaborateurs.</span>
-                  <span class="oss__meta mono" data-repo="Angular2_Dashboard">16 ★ · TypeScript</span>
-                </a>
-              </li>
-              <li>
-                <a class="oss__row" href="https://github.com/clamarque/kibana-plugins-installer" target="_blank" rel="noopener">
-                  <span class="oss__name">kibana-plugins-installer</span>
-                  <span class="oss__desc" data-i18n="oss.kibana_installer">Script Node pour installer automatiquement des plugins Kibana 5.</span>
-                  <span class="oss__meta mono" data-repo="kibana-plugins-installer">JavaScript</span>
-                </a>
-              </li>
-              <li>
-                <a class="oss__row" href="https://github.com/clamarque/workflow" target="_blank" rel="noopener">
-                  <span class="oss__name">workflow</span>
-                  <span class="oss__desc" data-i18n="oss.workflow">Gulpfile rapide pour optimiser les images et compiler/minifier le Sass.</span>
-                  <span class="oss__meta mono" data-repo="workflow">JavaScript</span>
-                </a>
-              </li>
+      <section class="beat" data-shape="code">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="oss.eye">III. À la carte</p>
+            <h2 data-i18n-html="oss.title">Et de l'<em>open source</em></h2>
+            <ul class="beat__list">
+              <li><a href="https://github.com/clamarque/kibana_health_metric_vis" target="_blank" rel="noopener">kibana_health_metric_vis</a> <span class="beat__meta" data-repo="kibana_health_metric_vis">46 ★ · HTML</span><p data-i18n="oss.1">Colore une métrique Kibana selon son état de santé.</p></li>
+              <li><a href="https://github.com/clamarque/Angular2_Dashboard" target="_blank" rel="noopener">Angular2_Dashboard</a> <span class="beat__meta" data-repo="Angular2_Dashboard">16 ★ · TypeScript</span><p data-i18n="oss.2">Plateforme de gestion de collaborateurs.</p></li>
+              <li><a href="https://github.com/clamarque/kibana-plugins-installer" target="_blank" rel="noopener">kibana-plugins-installer</a> <span class="beat__meta" data-repo="kibana-plugins-installer">JavaScript</span><p data-i18n="oss.3">Installe automatiquement des plugins Kibana 5.</p></li>
+              <li><a href="https://github.com/clamarque/workflow" target="_blank" rel="noopener">workflow</a> <span class="beat__meta" data-repo="workflow">JavaScript</span><p data-i18n="oss.4">Gulpfile pour optimiser les images et compiler le Sass.</p></li>
             </ul>
+            <a class="link" href="https://github.com/Clamarque?tab=repositories" target="_blank" rel="noopener" data-i18n="work.cta">Tous les projets ↗</a>
           </div>
         </div>
       </section>
 
-      <!-- 8. Parcours -->
-      <section class="section journey" id="section-experience">
-        <div class="container">
-          <div class="reveal">
-            <span class="eyebrow" data-i18n="exp.eyebrow">IV. Parcours</span>
-            <h2 class="h2" data-i18n-html="exp.title">Mon <em>parcours</em></h2>
-          </div>
-
-          <ol class="journey__list reveal">
-            <li class="journey__item">
-              <div>
-                <span class="journey__date" data-i18n="exp.1.date">2025 — auj.</span>
-                <span class="journey__company">Infogène · Lille</span>
-              </div>
-              <div>
-                <h3 data-i18n="exp.1.role">Tech lead · développeur full-stack</h3>
-                <p class="journey__desc" data-i18n="exp.1.desc">
-                  Maintenance applicative de niveau 3 sur Millenium,
-                  l'application de gestion immobilière de Foncia (7 000
-                  utilisateurs) : analyse des causes racines, correctifs en
-                  production, monitoring. Tech lead depuis novembre 2025.
-                </p>
-              </div>
-              <span class="journey__stack mono">TypeScript · React · Node · GitLab CI</span>
-            </li>
-
-            <li class="journey__item">
-              <div>
-                <span class="journey__date">2024</span>
-                <span class="journey__company">Sully Group · Lille</span>
-              </div>
-              <div>
-                <h3 data-i18n="exp.2.role">Lead dev full-stack — conseil</h3>
-                <ul class="journey__missions">
-                  <li><strong>Auchan Retail</strong> <span data-i18n="exp.2.m1">Refonte d'une app de gestion des stocks utilisée par des milliers de professionnels, en lead d'une équipe de 5 devs.</span></li>
-                  <li><strong>Eleneo</strong> <span data-i18n="exp.2.m2">Refonte de la plateforme de gestion SILO, dans le secteur de l'énergie.</span></li>
-                </ul>
-              </div>
-              <span class="journey__stack mono">NestJS · Vue 3 · GCP · TypeScript</span>
-            </li>
-
-            <li class="journey__item">
-              <div>
-                <span class="journey__date">2018 — 2023</span>
-                <span class="journey__company">Ineat · Lille</span>
-              </div>
-              <div>
-                <h3 data-i18n="exp.3.role">Du front-end au full-stack — conseil</h3>
-                <ul class="journey__missions">
-                  <li><strong>Boulanger</strong> <span data-i18n="exp.3.m1">Refonte du site e-commerce et design system en lit-element (3 ans).</span></li>
-                  <li><strong>Kiabi</strong> <span data-i18n="exp.3.m2">Refonte du tunnel de commande en Next.js.</span></li>
-                  <li><strong>ADEO</strong> <span data-i18n="exp.3.m3">Six applications internes : recrutement, RH, data (MDM), ciblage marketing par machine learning.</span></li>
-                  <li><strong data-i18n="exp.3.m4.label">Aussi</strong> <span>SBE Global, Voyages ELD, Vitodoc.</span></li>
-                </ul>
-              </div>
-              <span class="journey__stack mono">React · Next.js · Vue · Angular · Node</span>
-            </li>
-
-            <li class="journey__item">
-              <div>
-                <span class="journey__date">2016 — 2017</span>
-                <span class="journey__company">Sogeti (Capgemini)</span>
-              </div>
-              <div>
-                <h3 data-i18n="exp.4.role">Développeur front-end — conseil</h3>
-                <ul class="journey__missions">
-                  <li><strong>SNCF</strong> <span data-i18n="exp.4.m1">Plateforme de supervision sur la suite Elastic et plugins Kibana, puis plateforme d'intégration continue dans le cloud.</span></li>
-                </ul>
-              </div>
-              <span class="journey__stack mono">AngularJS · Angular · Elastic</span>
-            </li>
-
-            <li class="journey__item">
-              <div>
-                <span class="journey__date">2013 — 2016</span>
-                <span class="journey__company">EPSI · Lille</span>
-              </div>
-              <div>
-                <h3 data-i18n="exp.5.role">Diplôme d'ingénieur, informatique</h3>
-                <p class="journey__desc" data-i18n="exp.5.desc">
-                  Titre RNCP niveau 1 « Expert en informatique et systèmes
-                  d'information » : systèmes &amp; réseaux, développement
-                  applicatif, bases de données, gestion de projet.
-                </p>
-              </div>
-              <span class="journey__stack mono" data-i18n="exp.5.stack">Formation</span>
-            </li>
-          </ol>
-
-          <a
-            class="journey__more reveal"
-            href="https://www.linkedin.com/in/charleslamarque"
-            target="_blank"
-            rel="noopener"
-            data-i18n="exp.more"
-            >Parcours détaillé sur LinkedIn ↗</a
-          >
-        </div>
-      </section>
-
-      <!-- 9. Contact -->
-      <section class="contact" id="section-contact">
-        <div class="container">
-          <div class="contact__card reveal">
-            <span class="eyebrow" data-i18n="contact.eyebrow">V. Contact</span>
-            <h2 data-i18n-html="contact.title">
-              Un projet en tête ? <em>Parlons-en autour d'un cappuccino.</em>
-            </h2>
-            <hr class="rule contact__rule" />
-            <div class="contact__bottom">
-              <p class="contact__body" data-i18n="contact.body">
-                Missions freelance, builds produit, audits techniques — je
-                réponds généralement sous 24h. Basé à Lille, télétravail dans
-                toute l'Europe.
-              </p>
-              <div class="contact__actions">
-                <a
-                  href="mailto:clamarque.dev@gmail.com?subject=Projet%20freelance"
-                  class="btn btn--light"
-                  >clamarque.dev@gmail.com</a
-                >
-                <a
-                  href="https://www.linkedin.com/in/charleslamarque"
-                  target="_blank"
-                  rel="noopener"
-                  class="btn btn--outline-light"
-                  >LinkedIn ↗</a
-                >
-              </div>
+      <section class="beat" data-shape="cup" id="section-contact">
+        <div class="container beat__view">
+          <div class="beat__text">
+            <p class="eyebrow" data-i18n="contact.eye">IV. Contact</p>
+            <h2 data-i18n-html="contact.title">Un projet en tête ? <em>Parlons-en autour d'un cappuccino.</em></h2>
+            <p class="beat__body" data-i18n="contact.body">Ouvert aux missions ponctuelles. Je réponds généralement sous 24h. Basé à Lille, télétravail en Europe.</p>
+            <div class="hero__actions">
+              <a href="mailto:clamarque.dev@gmail.com?subject=Mission%20ponctuelle" class="btn btn--primary">clamarque.dev@gmail.com</a>
+              <a href="https://www.linkedin.com/in/charleslamarque" target="_blank" rel="noopener" class="btn btn--secondary">LinkedIn ↗</a>
             </div>
           </div>
         </div>
@@ -714,6 +423,6 @@
 
     <script defer src="js/i18n.js"></script>
     <script defer src="js/main.js"></script>
-    <script defer src="js/analytics.js"></script>
+    <script defer src="js/scene.js"></script>
   </body>
 </html>
