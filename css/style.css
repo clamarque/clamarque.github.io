@@ -640,6 +640,7 @@ h2 em {
 }
 
 .beat .link,
+.beat__body a,
 .beat__list a {
   text-decoration: underline;
   text-decoration-color: var(--caramel);
